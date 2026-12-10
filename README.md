@@ -1,10 +1,7 @@
-- 👋 Hi, I’m @Runit3003
-- 👀 I’m interested in ...
-- 🌱 I’m currently learning ...
-- 💞️ I’m looking to collaborate on ...
-- 📫 How to reach me ...
+# Hi, I'm Runit Jain 👋
 
-<!---
-Runit3003/Runit3003 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+MSc Medical Engineering student at FAU Erlangen-Nürnberg, specializing in Medical Image and Data Processing.
+
+- 🔬 Working towards research on glioblastoma (GBM) 
+- 💻 Programming: Python, C
+- 📫 Reach me: runitjain.acad@gmail.com
